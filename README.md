@@ -17,11 +17,7 @@ Las dos son gratuitas, sin cuentas ni telemetría, y Astra es de código abierto
 
 **[AutoDeploy](https://github.com/jgr-ry/AutoDeploy)** · Python, Flask<br>Recibe el webhook de GitHub en cada push, actualiza el código del servidor, reinicia el servicio y avisa por Discord. Con verificación de firma HMAC.
 
-**[JGR_Dealership](https://github.com/jgr-ry/JGR_Dealership)** · Lua, JavaScript, FiveM<br>Concesionario con catálogo, vista previa del vehículo, prueba de conducción y panel para gestionarlo desde el juego.
-
-**[JGR_Reports](https://github.com/jgr-ry/JGR_Reports)** · Lua, JavaScript, FiveM<br>Reportes y soporte dentro del juego, con chat en vivo entre jugadores y staff e historial de casos.
-
-Más scripts y utilidades en [todos los repositorios](https://github.com/jgr-ry?tab=repositories).
+Más en [todos los repositorios](https://github.com/jgr-ry?tab=repositories).
 
 ## Tecnologías
 
